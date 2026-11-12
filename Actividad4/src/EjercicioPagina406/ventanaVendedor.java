@@ -2,10 +2,8 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package ClaseVendedor;
-import java.awt.*;
-import java.awt.event.ActionEvent;
-import java.awt.event.ActionListener;
+package EjercicioPagina406;
+import java.awt.event.*;
 import javax.swing.*;
 
 /**
@@ -16,7 +14,6 @@ public class ventanaVendedor extends JFrame{
     private JTextField txtNombre;
     private JTextField txtApellido;
     private JTextField txtEdad;
-    private JLabel lblResultado;
     
     public ventanaVendedor(){
             setTitle("Registro de Vendedor");

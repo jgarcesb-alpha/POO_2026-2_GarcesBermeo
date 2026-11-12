@@ -2,10 +2,8 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
-package CalculosNumericos;
-import java.awt.*;
-import java.awt.event.ActionEvent;
-import java.awt.event.ActionListener;
+package EjercicioPagina412;
+import java.awt.event.*;
 import javax.swing.*;
 
 /**
@@ -51,30 +49,30 @@ public class ventanaCalculos extends JFrame{
             ejecutarOperacion("ln");
         });
     }
-        private void ejecutarOperacion(String tipo){
-            try{
-                String texto = txtValor.getText().trim();
-                if(texto.isEmpty()){
-                    throw new IllegalArgumentException("El campo no puede estar vacio");
-                }
-                double valor=Double.parseDouble(texto);
-                
-                if (tipo.equals("ln")){
-                    double resultado = CalculosNumericos.CalcularLN(valor);
-                    lblResultado.setText(String.format("Ln(%.2f)=%.4f", valor, resultado));
-                }
-                else if (tipo.equals("raiz")){
-                    double resultado = CalculosNumericos.CalcularRaiz(valor);
-                    lblResultado.setText(String.format("Raiz(%.2f)=%.4f", valor, resultado));
-                }
+    private void ejecutarOperacion(String tipo){
+        try{
+            String texto = txtValor.getText().trim();
+            if(texto.isEmpty()){
+                throw new IllegalArgumentException("El campo no puede estar vacio");
             }
-            catch (NumberFormatException ex){
-                JOptionPane.showMessageDialog(null, "Por favor ingrese un numero valido", "Error de formato", JOptionPane.ERROR_MESSAGE);
+            double valor=Double.parseDouble(texto);
+
+            if (tipo.equals("ln")){
+                double resultado = CalculosNumericos.CalcularLN(valor);
+                lblResultado.setText(String.format("Ln(%.2f)=%.4f", valor, resultado));
             }
-            catch(IllegalArgumentException ex){
-                JOptionPane.showMessageDialog(null, ex.getMessage(), "Error de validación", JOptionPane.WARNING_MESSAGE);
+            else if (tipo.equals("raiz")){
+                double resultado = CalculosNumericos.CalcularRaiz(valor);
+                lblResultado.setText(String.format("Raiz(%.2f)=%.4f", valor, resultado));
             }
         }
+        catch (NumberFormatException ex){
+            JOptionPane.showMessageDialog(null, "Por favor ingrese un numero valido", "Error de formato", JOptionPane.ERROR_MESSAGE);
+        }
+        catch(IllegalArgumentException ex){
+            JOptionPane.showMessageDialog(null, ex.getMessage(), "Error de validación", JOptionPane.WARNING_MESSAGE);
+        }
+    }
     
     
     public static void main(String[] args){
