@@ -2,6 +2,6 @@ NOMINA DE EMPLEADOS
 =======================================================
 Nombre             Apellidos             Sueldo Mensual
 -------------------------------------------------------
-Fernando           de Trastamara        $  5,500,000.00
+Juan Jose          Garces Bermeo        $  2,600,000.00
 -------------------------------------------------------
-TOTAL NOMINA                            $  5,500,000.00
+TOTAL NOMINA                            $  2,600,000.00
