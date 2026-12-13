@@ -16,7 +16,7 @@ GENEROS = ["M", "F"]
 class Empleado:
     nombre: str
     apellido: str
-    cargo: list
+    cargo: str
     genero: str
     diasTrabajo: int
     salarioDiario: float
@@ -281,7 +281,7 @@ class VentanaCalcularNomina(tk.Toplevel):
         
     def cargarDatos(self):
         for fila_id in self.tabla.get_children():
-            self.tabla.detlete(fila_id)
+            self.tabla.delete(fila_id)
             
         for nombre, apellido, sueldo in self.lista_empleados.obtenerMatriz():
             self.tabla.insert("",tk.END, values=(nombre, apellido, f"${sueldo:,.2f}"))
